@@ -7,7 +7,7 @@
   "dairy": 15.84,
   "crudeOil": 80.93,
   "urea": 826,
-  "asOf": "Dec 25, 2026 02:13 UTC",
-  "fetchedAt": "2026-12-25T02:13:22.078532+00:00",
+  "asOf": "Dec 26, 2026 02:04 UTC",
+  "fetchedAt": "2026-12-26T02:04:32.886603+00:00",
   "notes": "Auto-updated via GitHub Actions using Yahoo Finance futures data. Urea fertilizer price is a static estimate (no free API available)."
 }
