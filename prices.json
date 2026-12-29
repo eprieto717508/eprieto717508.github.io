@@ -1,13 +1,13 @@
 {
-  "corn": 4.46,
-  "soybeans": 12.77,
-  "wheat": 5.5,
-  "cattle": 226.72,
-  "hogs": 58.95,
-  "dairy": 15.84,
-  "crudeOil": 80.93,
+  "corn": 4.41,
+  "soybeans": 12.57,
+  "wheat": 5.41,
+  "cattle": 226.32,
+  "hogs": 57.33,
+  "dairy": 16.03,
+  "crudeOil": 80.91,
   "urea": 826,
-  "asOf": "Dec 26, 2026 02:04 UTC",
-  "fetchedAt": "2026-12-26T02:04:32.886603+00:00",
+  "asOf": "Dec 29, 2026 04:08 UTC",
+  "fetchedAt": "2026-12-29T04:08:49.629990+00:00",
   "notes": "Auto-updated via GitHub Actions using Yahoo Finance futures data. Urea fertilizer price is a static estimate (no free API available)."
 }
